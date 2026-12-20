@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DZIKRY.RAW — Muhammad Dzikry Aiman Photography</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0a0a0a',
+                        charcoal: '#141414',
+                        cream: '#f5f4e6',
+                        cobalt: '#0047AB'
+                    },
+                    fontFamily: {
+                        display: ['Anton', 'sans-serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #f5f4e6;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .font-display { font-family: 'Anton', sans-serif; }
+        .font-mono { font-family: 'JetBrains Mono', monospace; }
+        .grid-overlay {
+            background-image:
+                linear-gradient(to right, rgba(245,244,230,0.35) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(245,244,230,0.35) 1px, transparent 1px);
+            background-size: 33.333% 33.333%;
+        }
+        input[type="range"] {
+            accent-color: #f5f4e6;
+        }
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #2c2c2c; border-radius: 999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #444; }
+    </style>
+</head>
+<body class="bg-obsidian text-cream antialiased selection:bg-cream selection:text-obsidian">
+
+    <!-- NAVBAR -->
+    <header id="navbar" class="fixed inset-x-0 top-0 z-50 transition-all duration-300">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10">
+            <a href="#hero" class="font-display text-2xl uppercase tracking-wider text-cream">DZIKRY</a>
+
+            <nav class="hidden items-center gap-7 font-mono text-[11px] uppercase tracking-widest text-cream/80 md:flex">
+                <a href="#hero" class="hover:text-cream transition">Home</a>
+                <a href="#about" class="hover:text-cream transition">About</a>
+                <a href="#work" class="hover:text-cream transition">Work <span id="nav-work-count" class="text-cream/50">(06)</span></a>
+                <a href="#gear" class="hover:text-cream transition">Gear</a>
+                <a href="#contact" class="hover:text-cream transition">Contact</a>
+                <a href="#studio" id="nav-import-link" class="hidden rounded-full border border-cream/30 px-4 py-1.5 text-cream hover:bg-cream hover:text-obsidian transition">Import</a>
+            </nav>
+
+            <div class="hidden items-center gap-4 font-mono text-[11px] uppercase tracking-widest text-cream/70 md:flex">
+                <span id="live-clock">MY --:--</span>
+            </div>
+
+            <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="rounded-lg border border-cream/20 p-2 text-cream md:hidden">
+                <i data-lucide="menu" class="h-5 w-5"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden border-t border-cream/10 bg-obsidian/95 px-6 py-5 backdrop-blur-md md:hidden">
+            <div class="flex flex-col gap-4 font-mono text-xs uppercase tracking-widest text-cream/80">
+                <a href="#hero" class="mobile-nav-link hover:text-cream">Home</a>
+                <a href="#about" class="mobile-nav-link hover:text-cream">About</a>
+                <a href="#work" class="mobile-nav-link hover:text-cream">Work</a>
+                <a href="#gear" class="mobile-nav-link hover:text-cream">Gear</a>
+                <a href="#contact" class="mobile-nav-link hover:text-cream">Contact</a>
+                <a href="#studio" id="mobile-import-link" class="mobile-nav-link hidden text-cream">Import &amp; Manage</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative flex min-h-screen w-full flex-col justify-end overflow-hidden bg-obsidian">
+        <img id="hero-featured-img" src="https://images.unsplash.com/photo-1518623489648-a173ef7824f3?auto=format&fit=crop&w=2000&q=85" alt="Featured photograph" class="absolute inset-0 h-full w-full object-cover object-center">
+        <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/25 to-obsidian/55"></div>
+
+        <!-- Subtle Hairline Arcs -->
+        <svg class="pointer-events-none absolute inset-0 h-full w-full opacity-25" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none">
+            <circle cx="720" cy="450" r="360" stroke="#f5f4e6" stroke-width="0.75"/>
+            <path d="M-100 320 Q 720 620 1540 320" stroke="#f5f4e6" stroke-width="0.6"/>
+            <path d="M-100 580 Q 720 280 1540 580" stroke="#f5f4e6" stroke-width="0.6"/>
+        </svg>
+
+        <div class="relative z-10 mx-auto w-full max-w-7xl px-6 pb-8 pt-28 lg:px-10">
+            <div class="mb-4 flex flex-col justify-between gap-4 font-mono text-[11px] uppercase tracking-widest text-cream/85 sm:flex-row sm:items-end">
+                <div class="space-y-1">
+                    <p id="hero-email-display">hello@dzikry.raw</p>
+                    <p id="hero-exif-display" class="text-cream/60">f/2.8 · 1/500s · ISO 160</p>
+                </div>
+                <p class="max-w-xs text-left leading-relaxed text-cream/80 sm:text-right">
+                    Thoughtfully captured photographs that turn real moments, people, and places into timeless visual stories.
+                </p>
+            </div>
+
+            <h1 id="hero-name-display" class="w-full text-center font-display text-[17vw] uppercase leading-[0.82] tracking-tight text-cream sm:text-[15.5vw] lg:text-[13.5rem]">
+                DZIKRY AIMAN
+            </h1>
+        </div>
+    </section>
+
+    <!-- ABOUT ME SECTION (Split Poster) -->
+    <section id="about" class="bg-obsidian">
+        <div class="grid min-h-[85vh] w-full grid-cols-1 lg:grid-cols-2">
+            <!-- Left Column -->
+            <div class="flex flex-col justify-between px-6 py-20 lg:px-16 lg:py-24">
+                <div class="space-y-8">
+                    <h2 id="about-headline-display" class="font-display text-5xl uppercase leading-[0.94] tracking-tight text-cream sm:text-6xl lg:text-7xl">
+                        Authentic candid storytelling, natural light &amp; timeless color.
+                    </h2>
+                    <div class="max-w-lg space-y-4 font-mono text-xs leading-relaxed text-cream/75 sm:text-[13px]">
+                        <p id="about-bio-1-display">I'm Muhammad Dzikry Aiman (Dzikry), a Computer Science (Multimedia Computing) student and photographer based in Puchong, Selangor.</p>
+                        <p id="about-bio-2-display">Whether I'm wandering the rain-soaked back alleys of Kuala Lumpur, chasing golden hour along the Penang coast, or chalking up beside friends at the bouldering gym, my goal is the same: to freeze honest, unposed moments before they slip away.</p>
+                    </div>
+                    <div>
+                        <a href="#work" class="inline-flex items-center gap-2 border-b border-cream/40 pb-1 font-mono text-[11px] uppercase tracking-widest text-cream hover:border-cream transition">
+                            See all works <span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="mt-12 font-mono text-[11px] uppercase tracking-widest text-cream/50">
+                    <p id="about-role-display">Freelance Photographer</p>
+                    <p id="about-location-display" class="mt-1 text-cream/80">Puchong / Kuala Lumpur / Malaysia</p>
+                </div>
+            </div>
+
+            <!-- Right Column: Borderless Full-Height Portrait -->
+            <div class="relative min-h-[420px] w-full overflow-hidden bg-charcoal lg:min-h-full">
+                <img id="about-portrait-img" src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=1400&q=85" alt="About portrait" class="h-full w-full object-cover object-center">
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK / ARCHIVE SECTION (Editorial Slideshow) -->
+    <section id="work" class="bg-obsidian px-6 py-24 lg:px-10">
+        <div class="mx-auto max-w-7xl">
+            <div class="mb-10 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+                <div>
+                    <p class="mb-2 font-mono text-[11px] uppercase tracking-widest text-cream/50">&bull; My Works</p>
+                    <h2 class="font-display text-6xl uppercase tracking-tight text-cream sm:text-7xl">Archive</h2>
+                </div>
+                <div id="category-filters" class="flex flex-wrap gap-2 font-mono text-[11px] uppercase tracking-wider"></div>
+            </div>
+
+            <!-- Slideshow Frame -->
+            <div class="overflow-hidden border border-cream/10 bg-charcoal">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-cream/10 px-6 py-4">
+                    <div class="flex items-center gap-4">
+                        <span id="spotlight-cat" class="font-mono text-[10px] uppercase tracking-widest text-cream/55">Category</span>
+                        <h3 id="spotlight-title" class="text-lg font-medium text-cream sm:text-xl">Title</h3>
+                    </div>
+                    <div class="flex items-center gap-4 font-mono text-[11px] text-cream/60">
+                        <span id="spotlight-meta">Kuala Lumpur &bull; 2026</span>
+                        <button id="expand-spotlight-btn" type="button" class="text-cream hover:underline">Expand</button>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-[16/10] w-full overflow-hidden bg-obsidian sm:aspect-[21/10]">
+                    <img id="spotlight-img" src="" alt="Archive work" class="h-full w-full object-cover object-center transition-opacity duration-300">
+
+                    <button id="prev-slide-btn" type="button" aria-label="Previous image" class="absolute left-4 top-1/2 -translate-y-1/2 rounded-full border border-cream/25 bg-obsidian/60 p-3 text-cream backdrop-blur-sm transition hover:bg-cream hover:text-obsidian">
+                        <i data-lucide="chevron-left" class="h-5 w-5"></i>
+                    </button>
+                    <button id="next-slide-btn" type="button" aria-label="Next image" class="absolute right-4 top-1/2 -translate-y-1/2 rounded-full border border-cream/25 bg-obsidian/60 p-3 text-cream backdrop-blur-sm transition hover:bg-cream hover:text-obsidian">
+                        <i data-lucide="chevron-right" class="h-5 w-5"></i>
+                    </button>
+                </div>
+
+                <!-- Bottom Progress Dashes -->
+                <div id="slideshow-dots" class="flex items-center justify-center gap-2 border-t border-cream/10 px-6 py-4"></div>
+                <p id="spotlight-desc" class="border-t border-cream/10 px-6 py-3 text-center font-mono text-[11px] leading-relaxed text-cream/65"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GEAR BAG SECTION -->
+    <section id="gear" class="border-t border-cream/10 bg-charcoal px-6 py-24 lg:px-10">
+        <div class="mx-auto max-w-7xl">
+            <div class="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+                <div>
+                    <p class="mb-2 font-mono text-[11px] uppercase tracking-widest text-cream/50">&bull; What's In The Bag</p>
+                    <h2 class="font-display text-6xl uppercase tracking-tight text-cream sm:text-7xl">Gear &amp; Kit</h2>
+                </div>
+                <p class="max-w-sm font-mono text-xs leading-relaxed text-cream/60">A compact Fujifilm setup built for everyday carry, fast street encounters, and rich out-of-camera color.</p>
+            </div>
+            <div id="gear-list" class="divide-y divide-cream/10 border-y border-cream/10"></div>
+        </div>
+    </section>
+
+    <!-- OWNER-ONLY STUDIO: IMPORT & MANAGE -->
+    <section id="studio" class="hidden border-t border-cream/10 bg-obsidian px-6 py-24 lg:px-10">
+        <div class="mx-auto max-w-7xl">
+            <div class="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+                <div>
+                    <p class="mb-2 font-mono text-[11px] uppercase tracking-widest text-cream/50">&bull; Owner Gallery Studio</p>
+                    <h2 class="font-display text-5xl uppercase tracking-tight text-cream sm:text-6xl">Import &amp; Manage</h2>
+                </div>
+                <button id="exit-owner-btn" type="button" class="self-start rounded-full border border-cream/25 px-5 py-2 font-mono text-[11px] uppercase tracking-widest text-cream hover:bg-cream hover:text-obsidian transition sm:self-auto">Exit Owner Mode</button>
+            </div>
+
+            <!-- Studio Tab Bar -->
+            <div class="mb-8 flex flex-wrap gap-2 rounded-2xl border border-cream/10 bg-charcoal p-2 font-mono text-[11px] uppercase tracking-wider">
+                <button id="tab-local-btn" type="button" class="studio-tab-btn rounded-xl bg-cream px-4 py-2.5 text-obsidian transition">Add Photo</button>
+                <button id="tab-manage-btn" type="button" class="studio-tab-btn rounded-xl px-4 py-2.5 text-cream/70 hover:text-cream transition">Manage Archive</button>
+                <button id="tab-featured-btn" type="button" class="studio-tab-btn rounded-xl px-4 py-2.5 text-cream/70 hover:text-cream transition">Featured Images</button>
+                <button id="tab-about-btn" type="button" class="studio-tab-btn rounded-xl px-4 py-2.5 text-cream/70 hover:text-cream transition">About Me</button>
+                <button id="tab-gear-btn" type="button" class="studio-tab-btn rounded-xl px-4 py-2.5 text-cream/70 hover:text-cream transition">Gear</button>
+            </div>
+
+            <!-- TAB 1: ADD PHOTO (Unified Local Upload + URL) -->
+            <div id="tab-local-panel" class="studio-tab-panel rounded-2xl border border-cream/10 bg-charcoal p-6 sm:p-8">
+                <h3 class="mb-2 font-display text-3xl uppercase tracking-wide text-cream">Add Photo</h3>
+                <p class="mb-6 font-mono text-xs text-cream/60">Upload from your device or paste a direct image URL. Fill in the details below before adding.</p>
+
+                <div class="grid gap-4 sm:grid-cols-2">
+                    <div>
+                        <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">Title</label>
+                        <input id="direct-title-input" type="text" placeholder="Photo title" class="w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream focus:border-cream focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">Location &amp; Year</label>
+                        <input id="direct-meta-input" type="text" placeholder="Kuala Lumpur • 2026" value="Kuala Lumpur • 2026" class="w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream focus:border-cream focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">Category</label>
+                        <select id="import-category" class="w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream focus:border-cream focus:outline-none"></select>
+                    </div>
+                    <div>
+                        <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">Description</label>
+                        <input id="direct-desc-input" type="text" placeholder="Short story or notes behind this shot..." class="w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream focus:border-cream focus:outline-none">
+                    </div>
+                </div>
+
+                <div class="mt-6 grid gap-6 lg:grid-cols-2">
+                    <!-- Local Upload -->
+                    <label class="flex cursor-pointer flex-col items-center justify-center rounded-2xl border border-dashed border-cream/25 bg-obsidian p-8 text-center transition hover:border-cream/60">
+                        <i data-lucide="upload-cloud" class="mb-3 h-7 w-7 text-cream/70"></i>
+                        <span class="font-mono text-xs uppercase tracking-widest text-cream">Upload Local File(s)</span>
+                        <span class="mt-1 font-mono text-[10px] text-cream/45">Click to choose image(s) from your device</span>
+                        <input id="local-file-input" type="file" accept="image/*" multiple class="hidden">
+                    </label>
+
+                    <!-- Direct URL -->
+                    <div class="flex flex-col justify-between rounded-2xl border border-cream/10 bg-obsidian p-6">
+                        <div>
+                            <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">Or Add by Image URL</label>
+                            <input id="direct-url-input" type="url" placeholder="https://..." class="w-full rounded-xl border border-cream/15 bg-charcoal px-4 py-3 text-sm text-cream focus:border-cream focus:outline-none">
+                        </div>
+                        <button id="add-direct-url-btn" type="button" class="mt-4 w-full rounded-xl bg-cream px-6 py-3 font-mono text-xs uppercase tracking-widest text-obsidian hover:opacity-90 transition">Add to Archive</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: MANAGE ARCHIVE -->
+            <div id="tab-manage-panel" class="studio-tab-panel hidden rounded-2xl border border-cream/10 bg-charcoal p-6 sm:p-8">
+                <div class="mb-8 rounded-2xl border border-cream/10 bg-obsidian p-5">
+                    <div class="mb-4 flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+                        <div>
+                            <h4 class="font-display text-2xl uppercase tracking-wide text-cream">Archive Categories</h4>
+                            <p class="font-mono text-[11px] text-cream/55">Add or remove the filter pills shown above your Archive slideshow.</p>
+                        </div>
+                        <div class="flex gap-2">
+                            <input id="new-category-input" type="text" placeholder="New category name..." class="rounded-xl border border-cream/15 bg-charcoal px-3 py-2 text-xs text-cream focus:border-cream focus:outline-none">
+                            <button id="add-category-btn" type="button" class="rounded-xl bg-cream px-4 py-2 font-mono text-[11px] uppercase tracking-widest text-obsidian hover:opacity-85 transition">Add</button>
+                        </div>
+                    </div>
+                    <div id="category-editor-list" class="flex flex-wrap gap-2"></div>
+                </div>
+
+                <div class="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+                    <h3 class="font-display text-3xl uppercase tracking-wide text-cream">Organize Archive</h3>
+                    <select id="manage-filter-category" class="rounded-xl border border-cream/15 bg-obsidian px-4 py-2.5 text-sm text-cream focus:border-cream focus:outline-none">
+                        <option value="All">All Folders</option>
+                    </select>
+                </div>
+                <div id="manage-archive-list" class="space-y-3"></div>
+            </div>
+
+            <!-- TAB 4: FEATURED IMAGES -->
+            <div id="tab-featured-panel" class="studio-tab-panel hidden rounded-2xl border border-cream/10 bg-charcoal p-6 sm:p-8">
+                <div class="mb-6">
+                    <h3 class="font-display text-3xl uppercase tracking-wide text-cream">Featured Images</h3>
+                    <p class="font-mono text-xs text-cream/60">Swap or adjust your Hero, About Me, and Footer Banner photos.</p>
+                </div>
+                <div class="grid gap-6 md:grid-cols-3">
+                    <!-- Hero Card -->
+                    <div class="rounded-2xl border border-cream/10 bg-obsidian p-5">
+                        <h4 class="font-display text-xl uppercase text-cream">Hero Featured Image</h4>
+                        <p class="mb-3 font-mono text-[11px] text-cream/55">Displayed full-bleed in the Hero section.</p>
+                        <div class="mb-3 aspect-video w-full overflow-hidden rounded-xl bg-charcoal">
+                            <img id="preview-hero-img" src="" alt="Hero preview" class="h-full w-full object-cover">
+                        </div>
+                        <input id="edit-hero-url" type="text" placeholder="Image URL..." class="mb-2 w-full rounded-xl border border-cream/15 bg-charcoal px-3 py-2 text-xs text-cream">
+                        <div class="mb-2 flex gap-2">
+                            <button id="upload-hero-btn" type="button" class="flex-1 rounded-xl border border-cream/25 py-2 font-mono text-[11px] uppercase tracking-wider text-cream hover:bg-cream hover:text-obsidian transition">Upload</button>
+                            <button data-adjust-featured="hero" type="button" class="flex-1 rounded-xl border border-cream/25 py-2 font-mono text-[11px] uppercase tracking-wider text-cream hover:bg-cream hover:text-obsidian transition">Adjust</button>
+                            <input id="upload-hero-input" type="file" accept="image/*" class="hidden">
+                        </div>
+                        <input id="edit-hero-exif" type="text" placeholder="f/2.8 · 1/500s · ISO 160" class="w-full rounded-xl border border-cream/15 bg-charcoal px-3 py-2 font-mono text-[11px] text-cream">
+                    </div>
+
+                    <!-- About Me Card -->
+                    <div class="rounded-2xl border border-cream/10 bg-obsidian p-5">
+                        <h4 class="font-display text-xl uppercase text-cream">About Me Image</h4>
+                        <p class="mb-3 font-mono text-[11px] text-cream/55">Tall portrait on the right of About Me.</p>
+                        <div class="mb-3 aspect-video w-full overflow-hidden rounded-xl bg-charcoal">
+                            <img id="preview-about-img" src="" alt="About preview" class="h-full w-full object-cover">
+                        </div>
+                        <input id="edit-about-url" type="text" placeholder="Image URL..." class="mb-2 w-full rounded-xl border border-cream/15 bg-charcoal px-3 py-2 text-xs text-cream">
+                        <div class="flex gap-2">
+                            <button id="upload-about-btn" type="button" class="flex-1 rounded-xl border border-cream/25 py-2 font-mono text-[11px] uppercase tracking-wider text-cream hover:bg-cream hover:text-obsidian transition">Upload</button>
+                            <button data-adjust-featured="about" type="button" class="flex-1 rounded-xl border border-cream/25 py-2 font-mono text-[11px] uppercase tracking-wider text-cream hover:bg-cream hover:text-obsidian transition">Adjust</button>
+                            <input id="upload-about-input" type="file" accept="image/*" class="hidden">
+                        </div>
+                    </div>
+
+                    <!-- Footer Banner Card -->
+                    <div class="rounded-2xl border border-cream/10 bg-obsidian p-5">
+                        <h4 class="font-display text-xl uppercase text-cream">Footer Banner Image</h4>
+                        <p class="mb-3 font-mono text-[11px] text-cream/55">Wide monochrome banner above the footer.</p>
+                        <div class="mb-3 aspect-video w-full overflow-hidden rounded-xl bg-charcoal">
+                            <img id="preview-footer-img" src="" alt="Footer preview" class="h-full w-full object-cover grayscale">
+                        </div>
+                        <input id="edit-footer-url" type="text" placeholder="Image URL..." class="mb-2 w-full rounded-xl border border-cream/15 bg-charcoal px-3 py-2 text-xs text-cream">
+                        <div class="flex gap-2">
+                            <button id="upload-footer-btn" type="button" class="flex-1 rounded-xl border border-cream/25 py-2 font-mono text-[11px] uppercase tracking-wider text-cream hover:bg-cream hover:text-obsidian transition">Upload</button>
+                            <button data-adjust-featured="footer" type="button" class="flex-1 rounded-xl border border-cream/25 py-2 font-mono text-[11px] uppercase tracking-wider text-cream hover:bg-cream hover:text-obsidian transition">Adjust</button>
+                            <input id="upload-footer-input" type="file" accept="image/*" class="hidden">
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-6 flex justify-end gap-3">
+                    <button id="reset-profile-btn" type="button" class="rounded-xl border border-cream/25 px-5 py-2.5 font-mono text-xs uppercase tracking-widest text-cream hover:border-cream transition">Reset Defaults</button>
+                    <button type="button" class="save-profile-btn rounded-xl bg-cream px-6 py-2.5 font-mono text-xs uppercase tracking-widest text-obsidian hover:opacity-90 transition">Save Changes</button>
+                </div>
+            </div>
+
+            <!-- TAB 5: ABOUT ME -->
+            <div id="tab-about-panel" class="studio-tab-panel hidden rounded-2xl border border-cream/10 bg-charcoal p-6 sm:p-8">
+                <h3 class="mb-6 font-display text-3xl uppercase tracking-wide text-cream">Edit About Me</h3>
+                <div class="grid gap-4 sm:grid-cols-2">
+                    <div>
+                        <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">Display Name (Hero)</label>
+                        <input id="edit-name" type="text" class="w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream">
+                    </div>
+                    <div>
+                        <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">Email</label>
+                        <input id="edit-email" type="email" class="w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream">
+                    </div>
+                    <div>
+                        <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">Location</label>
+                        <input id="edit-location" type="text" class="w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream">
+                    </div>
+                    <div>
+                        <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">Role / Title (About Footer)</label>
+                        <input id="edit-about-role" type="text" placeholder="Freelance Photographer" class="w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream">
+                    </div>
+                    <div>
+                        <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">About Location Line</label>
+                        <input id="edit-about-location" type="text" placeholder="Puchong / Kuala Lumpur / Malaysia" class="w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream">
+                    </div>
+                    <div>
+                        <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">Headline</label>
+                        <input id="edit-headline" type="text" class="w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">Bio Paragraph 1</label>
+                        <textarea id="edit-bio-1" rows="3" class="w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream"></textarea>
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label class="mb-1.5 block font-mono text-[11px] uppercase tracking-widest text-cream/60">Bio Paragraph 2</label>
+                        <textarea id="edit-bio-2" rows="3" class="w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream"></textarea>
+                    </div>
+                </div>
+                <div class="mt-6 flex justify-end gap-3">
+                    <button type="button" class="save-profile-btn rounded-xl bg-cream px-6 py-2.5 font-mono text-xs uppercase tracking-widest text-obsidian hover:opacity-90 transition">Save Changes</button>
+                </div>
+            </div>
+
+            <!-- TAB 6: GEAR -->
+            <div id="tab-gear-panel" class="studio-tab-panel hidden rounded-2xl border border-cream/10 bg-charcoal p-6 sm:p-8">
+                <div class="mb-6 flex items-center justify-between gap-4">
+                    <h3 class="font-display text-3xl uppercase tracking-wide text-cream">Edit Gear Bag</h3>
+                    <button id="add-gear-btn" type="button" class="rounded-full border border-cream/25 px-4 py-2 font-mono text-[11px] uppercase tracking-widest text-cream hover:bg-cream hover:text-obsidian transition">+ Add Gear</button>
+                </div>
+                <div id="gear-editor-list" class="space-y-4"></div>
+                <div class="mt-6 flex justify-end">
+                    <button type="button" class="save-profile-btn rounded-xl bg-cream px-6 py-2.5 font-mono text-xs uppercase tracking-widest text-obsidian hover:opacity-90 transition">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / FOOTER (Editorial Monochrome Banner) -->
+    <footer id="contact" class="border-t border-cream/10 bg-obsidian">
+        <div class="h-56 w-full overflow-hidden bg-charcoal sm:h-72 lg:h-80">
+            <img id="footer-banner-img" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=2000&q=80" alt="Footer banner" class="h-full w-full object-cover grayscale contrast-125">
+        </div>
+
+        <div class="mx-auto max-w-7xl px-6 py-16 lg:px-10">
+            <div class="grid gap-12 lg:grid-cols-12">
+                <div class="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">
+                    <div>
+                        <p class="mb-4 font-mono text-[11px] uppercase tracking-widest text-cream/45">[Q] Navigate</p>
+                        <ul class="space-y-2.5 text-sm text-cream/80">
+                            <li><a href="#hero" class="hover:text-cream transition">Home</a></li>
+                            <li><a href="#about" class="hover:text-cream transition">About</a></li>
+                            <li><a href="#work" class="hover:text-cream transition">Work</a></li>
+                            <li><a href="#gear" class="hover:text-cream transition">Gear</a></li>
+                        </ul>
+                    </div>
+                    <div class="sm:col-span-2">
+                        <p class="mb-4 font-mono text-[11px] uppercase tracking-widest text-cream/45">[C] Contact</p>
+                        <ul class="space-y-2.5 text-sm text-cream/80">
+                            <li id="contact-location-display">Puchong / Kuala Lumpur, Malaysia</li>
+                            <li><a id="contact-email-display" href="mailto:hello@dzikry.raw" class="hover:text-cream transition">hello@dzikry.raw</a></li>
+                            <li>
+                                <a href="https://www.instagram.com/dzikryaiman/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-cream transition">
+                                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                        <circle cx="12" cy="12" r="4.5"></circle>
+                                        <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"></circle>
+                                    </svg>
+                                    <span>@dzikryaiman</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Compact Inquiry Form -->
+                <form id="contact-form" class="space-y-3 lg:col-span-5">
+                    <div class="grid gap-3 sm:grid-cols-2">
+                        <input id="inquiry-name" type="text" required placeholder="Your name *" class="w-full rounded-xl border border-cream/15 bg-charcoal px-4 py-3 text-xs text-cream focus:border-cream focus:outline-none">
+                        <input id="inquiry-email" type="email" required placeholder="Email address *" class="w-full rounded-xl border border-cream/15 bg-charcoal px-4 py-3 text-xs text-cream focus:border-cream focus:outline-none">
+                    </div>
+                    <textarea id="inquiry-msg" rows="3" required placeholder="Tell me about your shoot, location, and dates *" class="w-full rounded-xl border border-cream/15 bg-charcoal px-4 py-3 text-xs text-cream focus:border-cream focus:outline-none"></textarea>
+                    <button type="submit" class="inline-flex items-center gap-2 rounded-xl bg-cream px-6 py-3 font-mono text-[11px] uppercase tracking-widest text-obsidian hover:opacity-90 transition">
+                        Send Inquiry <i data-lucide="send" class="h-3.5 w-3.5"></i>
+                    </button>
+                </form>
+            </div>
+
+            <div class="mt-14 flex flex-wrap items-center justify-between gap-4 border-t border-cream/10 pt-6 font-mono text-[11px] uppercase tracking-widest text-cream/45">
+                <p>&copy; 2026 Muhammad Dzikry Aiman. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <button id="open-owner-modal-btn" type="button" class="inline-flex items-center gap-1.5 hover:text-cream transition">
+                        <i data-lucide="lock" class="h-3.5 w-3.5"></i> Owner Mode
+                    </button>
+                    <a href="#hero" class="hover:text-cream transition">Back to top &uarr;</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="overflow-hidden px-4 pb-4">
+            <p class="select-none text-center font-display text-[18vw] uppercase leading-[0.8] tracking-tight text-cream/[0.06]">DZIKRY.RAW</p>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox-modal" class="fixed inset-0 z-[70] hidden items-center justify-center bg-obsidian/95 p-4 backdrop-blur-md">
+        <button id="close-lightbox-btn" type="button" aria-label="Close" class="absolute right-6 top-6 rounded-full border border-cream/25 p-2.5 text-cream hover:bg-cream hover:text-obsidian transition">
+            <i data-lucide="x" class="h-5 w-5"></i>
+        </button>
+        <div class="max-h-[90vh] max-w-5xl text-center">
+            <img id="lightbox-img" src="" alt="Expanded photo" class="mx-auto max-h-[80vh] w-auto rounded-lg object-contain">
+            <p id="lightbox-caption" class="mt-4 font-mono text-xs uppercase tracking-widest text-cream/75"></p>
+        </div>
+    </div>
+
+    <!-- OWNER ACCESS MODAL -->
+    <div id="owner-modal" class="fixed inset-0 z-[75] hidden items-center justify-center bg-obsidian/90 p-4 backdrop-blur-sm">
+        <div class="w-full max-w-md rounded-2xl border border-cream/15 bg-charcoal p-8">
+            <div class="mb-4 flex items-center justify-between">
+                <h3 class="font-display text-3xl uppercase text-cream">Owner Access</h3>
+                <button id="close-owner-modal-btn" type="button" class="text-cream/60 hover:text-cream"><i data-lucide="x" class="h-5 w-5"></i></button>
+            </div>
+            <p class="mb-6 font-mono text-xs leading-relaxed text-cream/65">Enter Owner Mode to import photos, edit categories, adjust images, and update your About Me &amp; Gear sections.</p>
+            <button id="enter-owner-btn" type="button" class="w-full rounded-xl bg-cream py-3 font-mono text-xs uppercase tracking-widest text-obsidian hover:opacity-90 transition">Enter Studio</button>
+        </div>
+    </div>
+
+    <!-- CONFIRM UPLOAD MODAL -->
+    <div id="confirm-upload-modal" class="fixed inset-0 z-[78] hidden items-center justify-center bg-obsidian/90 p-4 backdrop-blur-sm">
+        <div class="w-full max-w-lg rounded-2xl border border-cream/15 bg-charcoal p-6 sm:p-8">
+            <div class="mb-4 flex items-center justify-between">
+                <h3 class="font-display text-3xl uppercase text-cream">Confirm Upload</h3>
+                <button id="cancel-upload-x-btn" type="button" aria-label="Close" class="text-cream/60 hover:text-cream"><i data-lucide="x" class="h-5 w-5"></i></button>
+            </div>
+            <div class="mb-4 aspect-video w-full overflow-hidden rounded-xl border border-cream/10 bg-obsidian">
+                <img id="confirm-upload-preview" src="" alt="Upload preview" class="h-full w-full object-cover">
+            </div>
+            <div id="confirm-upload-details" class="mb-6 space-y-1.5 rounded-xl border border-cream/10 bg-obsidian p-4 font-mono text-xs text-cream/80"></div>
+            <div class="flex gap-3">
+                <button id="cancel-upload-btn" type="button" class="flex-1 rounded-xl border border-cream/25 py-3 font-mono text-xs uppercase tracking-widest text-cream hover:border-cream transition">Cancel</button>
+                <button id="confirm-upload-btn" type="button" class="flex-1 rounded-xl bg-cream py-3 font-mono text-xs uppercase tracking-widest text-obsidian hover:opacity-90 transition">Confirm &amp; Add</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ADJUST PHOTO MODAL -->
+    <div id="adjust-modal" class="fixed inset-0 z-[80] hidden items-center justify-center bg-obsidian/90 p-4 backdrop-blur-md">
+        <div class="grid w-full max-w-5xl overflow-hidden rounded-2xl border border-cream/15 bg-charcoal lg:grid-cols-12">
+            <!-- Preview Canvas -->
+            <div class="flex flex-col justify-center bg-obsidian p-6 lg:col-span-7">
+                <p id="adjust-modal-label" class="mb-3 font-mono text-[11px] uppercase tracking-widest text-cream/55">Editing Photo</p>
+
+                <!-- Aspect Ratio & Grid Controls -->
+                <div class="mb-4 flex flex-wrap gap-2 font-mono text-[10px] uppercase tracking-wider">
+                    <button type="button" data-ratio="hero" class="adjust-ratio-btn rounded-lg border border-cream/20 px-3 py-1.5 text-cream/75 hover:border-cream">Hero 16:9</button>
+                    <button type="button" data-ratio="about" class="adjust-ratio-btn rounded-lg border border-cream/20 px-3 py-1.5 text-cream/75 hover:border-cream">About 4:5</button>
+                    <button type="button" data-ratio="work" class="adjust-ratio-btn rounded-lg border border-cream/20 px-3 py-1.5 text-cream/75 hover:border-cream">Work 21:10</button>
+                    <button type="button" data-ratio="footer" class="adjust-ratio-btn rounded-lg border border-cream/20 px-3 py-1.5 text-cream/75 hover:border-cream">Footer 21:7</button>
+                    <button id="toggle-grid-btn" type="button" class="rounded-lg border border-cream/20 px-3 py-1.5 text-cream/75 hover:border-cream">Grid</button>
+                </div>
+
+                <div id="adjust-preview-frame" class="relative mx-auto aspect-video w-full cursor-grab overflow-hidden rounded-xl border border-cream/15 bg-charcoal active:cursor-grabbing select-none touch-none">
+                    <img id="adjust-preview-img" src="" alt="Adjust preview" draggable="false" class="h-full w-full object-cover will-change-transform pointer-events-none">
+                    <div id="adjust-grid-overlay" class="grid-overlay pointer-events-none absolute inset-0 hidden"></div>
+                    <span class="pointer-events-none absolute bottom-3 left-1/2 -translate-x-1/2 rounded-full bg-obsidian/70 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-cream/85 backdrop-blur-sm">Drag image to reposition</span>
+                </div>
+            </div>
+
+            <!-- Controls Panel -->
+            <div class="flex flex-col justify-between p-6 lg:col-span-5">
+                <div>
+                    <div class="mb-5 flex items-center justify-between">
+                        <h3 class="font-display text-3xl uppercase text-cream">Adjust Photo</h3>
+                        <button id="close-adjust-btn" type="button" aria-label="Close" class="rounded-full p-1 text-cream/60 hover:text-cream"><i data-lucide="x" class="h-5 w-5"></i></button>
+                    </div>
+
+                    <p class="mb-2 font-mono text-[10px] uppercase tracking-widest text-cream/50">Presets</p>
+                    <div class="mb-5 grid grid-cols-2 gap-2 font-mono text-[10px] uppercase tracking-wider">
+                        <button type="button" data-preset="natural" class="preset-btn rounded-lg border border-cream/20 py-2 text-cream hover:bg-cream hover:text-obsidian transition">Natural</button>
+                        <button type="button" data-preset="chrome" class="preset-btn rounded-lg border border-cream/20 py-2 text-cream hover:bg-cream hover:text-obsidian transition">Classic Chrome</button>
+                        <button type="button" data-preset="acros" class="preset-btn rounded-lg border border-cream/20 py-2 text-cream hover:bg-cream hover:text-obsidian transition">Acros B&amp;W</button>
+                        <button type="button" data-preset="vintage" class="preset-btn rounded-lg border border-cream/20 py-2 text-cream hover:bg-cream hover:text-obsidian transition">Warm Vintage</button>
+                    </div>
+
+                    <div class="space-y-3 font-mono text-[10px] uppercase tracking-wider text-cream/75">
+                        <div>
+                            <div class="mb-1 flex justify-between"><span>Brightness</span><span id="val-brightness">100%</span></div>
+                            <input id="adj-brightness" type="range" min="50" max="150" value="100" class="w-full">
+                        </div>
+                        <div>
+                            <div class="mb-1 flex justify-between"><span>Contrast</span><span id="val-contrast">100%</span></div>
+                            <input id="adj-contrast" type="range" min="50" max="160" value="100" class="w-full">
+                        </div>
+                        <div>
+                            <div class="mb-1 flex justify-between"><span>Saturation</span><span id="val-saturation">100%</span></div>
+                            <input id="adj-saturation" type="range" min="0" max="180" value="100" class="w-full">
+                        </div>
+                        <div>
+                            <div class="mb-1 flex justify-between"><span>Warmth (Sepia)</span><span id="val-sepia">0%</span></div>
+                            <input id="adj-sepia" type="range" min="0" max="80" value="0" class="w-full">
+                        </div>
+                        <div>
+                            <div class="mb-1 flex justify-between"><span>Zoom / Scale</span><span id="val-zoom">100%</span></div>
+                            <input id="adj-zoom" type="range" min="100" max="200" value="100" class="w-full">
+                        </div>
+                        <div class="rounded-lg border border-cream/10 bg-obsidian px-3 py-2 flex justify-between text-cream/65">
+                            <span>Position (Drag Preview)</span>
+                            <span id="val-pos">X: 50% · Y: 50%</span>
+                        </div>
+                        <div>
+                            <div class="mb-1 flex justify-between"><span>Rotate</span><span id="val-rotate">0&deg;</span></div>
+                            <input id="adj-rotate" type="range" min="-15" max="15" value="0" class="w-full">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-6 flex gap-3">
+                    <button id="reset-adjust-btn" type="button" class="rounded-xl border border-cream/25 px-4 py-2.5 font-mono text-[11px] uppercase tracking-widest text-cream hover:border-cream transition">Reset</button>
+                    <button id="save-adjust-btn" type="button" class="flex-1 rounded-xl bg-cream py-2.5 font-mono text-[11px] uppercase tracking-widest text-obsidian hover:opacity-90 transition">Save Adjustments</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div id="toast" class="pointer-events-none fixed bottom-6 left-1/2 z-[90] -translate-x-1/2 rounded-full bg-cream px-5 py-2.5 font-mono text-[11px] uppercase tracking-widest text-obsidian opacity-0 shadow-lg transition-opacity duration-300"></div>
+
+    <script>
+        const STORAGE_KEY_PHOTOS = 'dzikry_portfolio_photos_v2';
+        const STORAGE_KEY_PROFILE = 'dzikry_portfolio_profile_v2';
+        const STORAGE_KEY_CATEGORIES = 'dzikry_portfolio_categories_v1';
+
+        const defaultCategories = ['Street & Urban', 'Portraits', 'Bouldering', 'Landscapes'];
+
+        const defaultPhotos = [
+            { id: 'p1', title: 'After the Monsoon', category: 'Landscapes', meta: 'Kuala Lumpur • 2026', src: 'https://images.unsplash.com/photo-1518623489648-a173ef7824f3?auto=format&fit=crop&w=1800&q=85' },
+            { id: 'p2', title: 'Meridian Shadows', category: 'Street & Urban', meta: 'Pasar Seni • 2026', src: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1800&q=85' },
+            { id: 'p3', title: 'Neon Rain', category: 'Street & Urban', meta: 'Bukit Bintang • 2025', src: 'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1800&q=85' },
+            { id: 'p4', title: 'Golden Hour Coast', category: 'Landscapes', meta: 'Penang • 2025', src: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=85' },
+            { id: 'p5', title: 'Chalk & Focus', category: 'Bouldering', meta: 'Puchong • 2026', src: 'https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=1800&q=85' },
+            { id: 'p6', title: 'Quiet Portrait', category: 'Portraits', meta: 'Selangor • 2025', src: 'https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=1800&q=85' }
+        ];
+
+        const defaultProfile = {
+            name: 'DZIKRY AIMAN',
+            email: 'hello@dzikry.raw',
+            location: 'Puchong / Kuala Lumpur, Malaysia',
+            aboutRole: 'Freelance Photographer',
+            aboutLocation: 'Puchong / Kuala Lumpur / Malaysia',
+            headline: 'Authentic candid storytelling, natural light & timeless color.',
+            bio1: "I'm Muhammad Dzikry Aiman (Dzikry), a Computer Science (Multimedia Computing) student and photographer based in Puchong, Selangor.",
+            bio2: "Whether I'm wandering the rain-soaked back alleys of Kuala Lumpur, chasing golden hour along the Penang coast, or chalking up beside friends at the bouldering gym, my goal is the same: to freeze honest, unposed moments before they slip away.",
+            heroImg: 'https://images.unsplash.com/photo-1518623489648-a173ef7824f3?auto=format&fit=crop&w=2000&q=85',
+            heroExif: 'f/2.8 · 1/500s · ISO 160',
+            aboutImg: 'https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=1400&q=85',
+            footerImg: 'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=2000&q=80',
+            gear: [
+                { role: 'Body', name: 'Fujifilm X-M5', spec: '26.1MP X-Trans CMOS 4', notes: 'Compact, dial-driven, and discreet. Built around the dedicated Film Simulation dial for instant tonal shifts in the field.' },
+                { role: 'Lens', name: 'Sigma 18-50mm f/2.8 DC DN', spec: '27-75mm Eq. • Constant f/2.8', notes: 'Versatile everyday zoom covering wide street scenes, candid portraits, and low-light bouldering gyms without swapping glass.' },
+                { role: 'Film Sims', name: 'Favorite Recipes', spec: 'Classic Chrome / Classic Neg / Acros +R', notes: 'Tuned for rich out-of-camera color and crisp contrast across harsh tropical sun and neon city nights.' }
+            ]
+        };
+
+        const defaultAdjust = { brightness: 100, contrast: 100, saturation: 100, sepia: 0, zoom: 100, posX: 50, posY: 50, rotate: 0 };
+        const adjustPresets = {
+            natural: { brightness: 100, contrast: 100, saturation: 100, sepia: 0 },
+            chrome: { brightness: 98, contrast: 118, saturation: 82, sepia: 10 },
+            acros: { brightness: 102, contrast: 132, saturation: 0, sepia: 0 },
+            vintage: { brightness: 104, contrast: 96, saturation: 88, sepia: 32 }
+        };
+
+        function loadFromStorage(key, fallback) {
+            try {
+                const raw = localStorage.getItem(key);
+                return raw ? JSON.parse(raw) : structuredClone(fallback);
+            } catch {
+                return structuredClone(fallback);
+            }
+        }
+
+        let photos = loadFromStorage(STORAGE_KEY_PHOTOS, defaultPhotos);
+        let profile = loadFromStorage(STORAGE_KEY_PROFILE, defaultProfile);
+        let categories = loadFromStorage(STORAGE_KEY_CATEGORIES, defaultCategories);
+        let activeCategory = 'All';
+        let activeSpotlightIndex = 0;
+        let adjustTarget = null; // { type: 'photo', index } or { type: 'featured', key: 'hero'|'about'|'footer' }
+        let tempAdjust = { ...defaultAdjust };
+
+        function showToast(msg) {
+            const t = document.getElementById('toast');
+            if (!t) return;
+            t.textContent = msg;
+            t.classList.remove('opacity-0');
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => t.classList.add('opacity-0'), 2600);
+        }
+
+        function safeSetItem(key, value) {
+            try {
+                localStorage.setItem(key, value);
+                return true;
+            } catch (err) {
+                console.warn('Storage quota exceeded for', key, err);
+                showToast('Storage limit reached — try fewer or smaller photos');
+                return false;
+            }
+        }
+
+        function compressImageFile(file, maxWidth = 1400, quality = 0.78) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onerror = reject;
+                reader.onload = ev => {
+                    const img = new Image();
+                    img.onerror = () => resolve(ev.target.result);
+                    img.onload = () => {
+                        let { width, height } = img;
+                        if (width > maxWidth) {
+                            height = Math.round((height * maxWidth) / width);
+                            width = maxWidth;
+                        }
+                        const canvas = document.createElement('canvas');
+                        canvas.width = width;
+                        canvas.height = height;
+                        const ctx = canvas.getContext('2d');
+                        ctx.drawImage(img, 0, 0, width, height);
+                        resolve(canvas.toDataURL('image/jpeg', quality));
+                    };
+                    img.src = ev.target.result;
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        function setText(id, text) {
+            const el = document.getElementById(id);
+            if (el) el.textContent = text;
+        }
+
+        function updateClock() {
+            const el = document.getElementById('live-clock');
+            if (!el) return;
+            const now = new Date();
+            const timeStr = now.toLocaleTimeString('en-GB', {
+                timeZone: 'Asia/Kuala_Lumpur',
+                hour: '2-digit',
+                minute: '2-digit',
+                hour12: false
+            });
+            el.textContent = `MY ${timeStr}`;
+        }
+
+        function getFilteredPhotos() {
+            if (activeCategory === 'All') return photos;
+            return photos.filter(p => p.category === activeCategory);
+        }
+
+        function applyPhotoAdjustments(imgEl, adjust) {
+            if (!imgEl) return;
+            const a = { ...defaultAdjust, ...(adjust || {}) };
+            imgEl.style.filter = `brightness(${a.brightness}%) contrast(${a.contrast}%) saturate(${a.saturation}%) sepia(${a.sepia}%)`;
+            imgEl.style.objectPosition = `${a.posX}% ${a.posY}%`;
+            imgEl.style.transformOrigin = `${a.posX}% ${a.posY}%`;
+            imgEl.style.transform = `scale(${a.zoom / 100}) rotate(${a.rotate}deg)`;
+        }
+
+        function renderCategories() {
+            const filterBar = document.getElementById('category-filters');
+            const editorList = document.getElementById('category-editor-list');
+            const importSelect = document.getElementById('import-category');
+            const manageSelect = document.getElementById('manage-filter-category');
+
+            if (activeCategory !== 'All' && !categories.includes(activeCategory)) {
+                activeCategory = 'All';
+            }
+
+            if (filterBar) {
+                filterBar.innerHTML = '';
+                ['All', ...categories].forEach(cat => {
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    const isActive = activeCategory === cat;
+                    btn.className = isActive
+                        ? 'rounded-full bg-cream px-4 py-1.5 text-obsidian transition'
+                        : 'rounded-full border border-cream/25 px-4 py-1.5 text-cream/75 hover:border-cream hover:text-cream transition';
+                    btn.textContent = cat;
+                    btn.addEventListener('click', () => {
+                        activeCategory = cat;
+                        activeSpotlightIndex = 0;
+                        renderCategories();
+                        renderGallery();
+                    });
+                    filterBar.appendChild(btn);
+                });
+            }
+
+            if (importSelect) {
+                importSelect.innerHTML = categories.map(c => `<option value="${c}">${c}</option>`).join('');
+            }
+            if (manageSelect) {
+                const prev = manageSelect.value || 'All';
+                manageSelect.innerHTML = `<option value="All">All Folders</option>` + categories.map(c => `<option value="${c}">${c}</option>`).join('');
+                manageSelect.value = categories.includes(prev) ? prev : 'All';
+            }
+
+            if (editorList) {
+                editorList.innerHTML = '';
+                categories.forEach((cat, idx) => {
+                    const pill = document.createElement('div');
+                    pill.className = 'inline-flex items-center gap-2 rounded-full border border-cream/20 bg-charcoal px-3 py-1.5 font-mono text-[11px] text-cream';
+                    pill.innerHTML = `<span>${cat}</span>`;
+                    const delBtn = document.createElement('button');
+                    delBtn.type = 'button';
+                    delBtn.className = 'text-cream/50 hover:text-red-400 transition';
+                    delBtn.innerHTML = '&times;';
+                    delBtn.title = `Remove ${cat}`;
+                    delBtn.addEventListener('click', () => {
+                        if (categories.length <= 1) { showToast('Keep at least one category'); return; }
+                        categories.splice(idx, 1);
+                        safeSetItem(STORAGE_KEY_CATEGORIES, JSON.stringify(categories));
+                        renderCategories();
+                        renderManageArchive();
+                        renderGallery();
+                        showToast(`Removed "${cat}"`);
+                    });
+                    pill.appendChild(delBtn);
+                    editorList.appendChild(pill);
+                });
+            }
+        }
+
+        function renderGallery() {
+            const countEl = document.getElementById('nav-work-count');
+            if (countEl) countEl.textContent = `(${String(photos.length).padStart(2, '0')})`;
+
+            const filtered = getFilteredPhotos();
+            const img = document.getElementById('spotlight-img');
+            const dots = document.getElementById('slideshow-dots');
+            const desc = document.getElementById('spotlight-desc');
+
+            if (!filtered.length) {
+                setText('spotlight-cat', activeCategory);
+                setText('spotlight-title', 'No photos in this folder yet');
+                setText('spotlight-meta', '');
+                if (img) img.src = '';
+                if (desc) desc.textContent = '';
+                if (dots) dots.innerHTML = '';
+                return;
+            }
+
+            if (activeSpotlightIndex >= filtered.length) activeSpotlightIndex = 0;
+            if (activeSpotlightIndex < 0) activeSpotlightIndex = filtered.length - 1;
+            const current = filtered[activeSpotlightIndex];
+
+            setText('spotlight-cat', current.category || 'Archive');
+            setText('spotlight-title', current.title || 'Untitled');
+            setText('spotlight-meta', current.meta || '');
+            if (img) {
+                img.src = current.src;
+                img.alt = current.title || 'Archive work';
+                applyPhotoAdjustments(img, current.adjust);
+            }
+            if (desc) {
+                desc.textContent = current.description || '';
+                desc.classList.toggle('hidden', !current.description);
+            }
+
+            if (dots) {
+                dots.innerHTML = '';
+                filtered.forEach((_, idx) => {
+                    const bar = document.createElement('button');
+                    bar.type = 'button';
+                    bar.setAttribute('aria-label', `Slide ${idx + 1}`);
+                    bar.className = idx === activeSpotlightIndex
+                        ? 'h-0.5 w-10 bg-cream transition-all'
+                        : 'h-0.5 w-6 bg-cream/25 hover:bg-cream/60 transition-all';
+                    bar.addEventListener('click', () => {
+                        activeSpotlightIndex = idx;
+                        renderGallery();
+                    });
+                    dots.appendChild(bar);
+                });
+            }
+        }
+
+        function stepSlideshow(delta) {
+            const filtered = getFilteredPhotos();
+            if (!filtered.length) return;
+            activeSpotlightIndex = (activeSpotlightIndex + delta + filtered.length) % filtered.length;
+            renderGallery();
+        }
+
+        function renderManageArchive() {
+            const list = document.getElementById('manage-archive-list');
+            const filterVal = document.getElementById('manage-filter-category')?.value || 'All';
+            if (!list) return;
+            list.innerHTML = '';
+
+            photos.forEach((p, idx) => {
+                if (filterVal !== 'All' && p.category !== filterVal) return;
+                const row = document.createElement('div');
+                row.className = 'flex flex-col gap-3 rounded-2xl border border-cream/10 bg-obsidian p-4';
+                row.innerHTML = `
+                    <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+                        <div class="h-14 w-24 shrink-0 overflow-hidden rounded-lg bg-charcoal">
+                            <img src="${p.src}" alt="${p.title}" class="h-full w-full object-cover">
+                        </div>
+                        <input type="text" value="${(p.title || '').replace(/"/g, '&quot;')}" data-field="title" placeholder="Photo title" class="flex-1 rounded-xl border border-cream/15 bg-charcoal px-3 py-2 text-xs text-cream">
+                        <input type="text" value="${(p.meta || '').replace(/"/g, '&quot;')}" data-field="meta" placeholder="Location • Year" class="rounded-xl border border-cream/15 bg-charcoal px-3 py-2 text-xs text-cream sm:w-48">
+                        <select data-field="category" class="rounded-xl border border-cream/15 bg-charcoal px-3 py-2 text-xs text-cream">
+                            ${categories.map(c => `<option value="${c}" ${c === p.category ? 'selected' : ''}>${c}</option>`).join('')}
+                        </select>
+                        <div class="flex gap-2">
+                            <button type="button" data-action="save" class="rounded-xl bg-cream px-3 py-2 font-mono text-[10px] uppercase tracking-wider text-obsidian hover:opacity-85 transition">Save</button>
+                            <button type="button" data-action="adjust" class="rounded-xl border border-cream/25 px-3 py-2 font-mono text-[10px] uppercase tracking-wider text-cream hover:bg-cream hover:text-obsidian transition">Adjust</button>
+                            <button type="button" data-action="delete" class="rounded-xl border border-red-500/40 px-3 py-2 font-mono text-[10px] uppercase tracking-wider text-red-400 hover:bg-red-500 hover:text-cream transition">Delete</button>
+                        </div>
+                    </div>
+                    <input type="text" value="${(p.description || '').replace(/"/g, '&quot;')}" data-field="description" placeholder="Add a short description or story behind this shot..." class="w-full rounded-xl border border-cream/10 bg-charcoal px-3 py-2 text-xs text-cream/85 placeholder:text-cream/35 focus:border-cream/40 focus:outline-none">
+                `;
+                row.querySelector('[data-field="title"]').addEventListener('change', e => {
+                    photos[idx].title = e.target.value;
+                    safeSetItem(STORAGE_KEY_PHOTOS, JSON.stringify(photos));
+                    renderGallery();
+                });
+                row.querySelector('[data-field="meta"]').addEventListener('change', e => {
+                    photos[idx].meta = e.target.value;
+                    safeSetItem(STORAGE_KEY_PHOTOS, JSON.stringify(photos));
+                    renderGallery();
+                });
+                row.querySelector('[data-field="category"]').addEventListener('change', e => {
+                    photos[idx].category = e.target.value;
+                    safeSetItem(STORAGE_KEY_PHOTOS, JSON.stringify(photos));
+                    renderGallery();
+                });
+                row.querySelector('[data-field="description"]').addEventListener('change', e => {
+                    photos[idx].description = e.target.value;
+                    safeSetItem(STORAGE_KEY_PHOTOS, JSON.stringify(photos));
+                    renderGallery();
+                });
+                row.querySelector('[data-action="save"]').addEventListener('click', () => {
+                    photos[idx].title = row.querySelector('[data-field="title"]').value.trim();
+                    photos[idx].meta = row.querySelector('[data-field="meta"]').value.trim();
+                    photos[idx].category = row.querySelector('[data-field="category"]').value;
+                    photos[idx].description = row.querySelector('[data-field="description"]').value.trim();
+                    safeSetItem(STORAGE_KEY_PHOTOS, JSON.stringify(photos));
+                    renderGallery();
+                    showToast('Photo changes saved!');
+                });
+                row.querySelector('[data-action="adjust"]').addEventListener('click', () => openAdjustModal({ type: 'photo', index: idx }));
+                row.querySelector('[data-action="delete"]').addEventListener('click', () => {
+                    photos.splice(idx, 1);
+                    safeSetItem(STORAGE_KEY_PHOTOS, JSON.stringify(photos));
+                    renderManageArchive();
+                    renderGallery();
+                    showToast('Photo removed');
+                });
+                list.appendChild(row);
+            });
+        }
+
+        function renderProfile() {
+            setText('hero-name-display', profile.name);
+            setText('hero-email-display', profile.email);
+            setText('hero-exif-display', profile.heroExif);
+            setText('about-headline-display', profile.headline);
+            setText('about-bio-1-display', profile.bio1);
+            setText('about-bio-2-display', profile.bio2);
+            setText('about-role-display', profile.aboutRole || 'Freelance Photographer');
+            setText('about-location-display', profile.aboutLocation || profile.location);
+            setText('contact-location-display', profile.location);
+            const emailLink = document.getElementById('contact-email-display');
+            if (emailLink) { emailLink.textContent = profile.email; emailLink.href = `mailto:${profile.email}`; }
+
+            const heroImg = document.getElementById('hero-featured-img');
+            const aboutImg = document.getElementById('about-portrait-img');
+            const footerImg = document.getElementById('footer-banner-img');
+            if (heroImg) { heroImg.src = profile.heroImg; applyPhotoAdjustments(heroImg, profile.heroAdjust); }
+            if (aboutImg) { aboutImg.src = profile.aboutImg; applyPhotoAdjustments(aboutImg, profile.aboutAdjust); }
+            if (footerImg) { footerImg.src = profile.footerImg; applyPhotoAdjustments(footerImg, profile.footerAdjust); }
+
+            const setVal = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
+            setVal('edit-name', profile.name);
+            setVal('edit-email', profile.email);
+            setVal('edit-location', profile.location);
+            setVal('edit-about-role', profile.aboutRole);
+            setVal('edit-about-location', profile.aboutLocation);
+            setVal('edit-headline', profile.headline);
+            setVal('edit-bio-1', profile.bio1);
+            setVal('edit-bio-2', profile.bio2);
+            setVal('edit-hero-url', profile.heroImg);
+            setVal('edit-hero-exif', profile.heroExif);
+            setVal('edit-about-url', profile.aboutImg);
+            setVal('edit-footer-url', profile.footerImg);
+
+            const pHero = document.getElementById('preview-hero-img');
+            const pAbout = document.getElementById('preview-about-img');
+            const pFooter = document.getElementById('preview-footer-img');
+            if (pHero) { pHero.src = profile.heroImg; applyPhotoAdjustments(pHero, profile.heroAdjust); }
+            if (pAbout) { pAbout.src = profile.aboutImg; applyPhotoAdjustments(pAbout, profile.aboutAdjust); }
+            if (pFooter) { pFooter.src = profile.footerImg; applyPhotoAdjustments(pFooter, profile.footerAdjust); }
+        }
+
+        function renderGear() {
+            const list = document.getElementById('gear-list');
+            const editor = document.getElementById('gear-editor-list');
+            if (list) {
+                list.innerHTML = (profile.gear || []).map(g => `
+                    <div class="grid gap-4 py-8 md:grid-cols-12 md:items-baseline">
+                        <p class="font-mono text-[11px] uppercase tracking-widest text-cream/50 md:col-span-2">${g.role}</p>
+                        <h3 class="font-display text-3xl uppercase tracking-tight text-cream md:col-span-4">${g.name}</h3>
+                        <p class="font-mono text-xs text-cream/70 md:col-span-3">${g.spec}</p>
+                        <p class="text-sm leading-relaxed text-cream/65 md:col-span-3">${g.notes}</p>
+                    </div>
+                `).join('');
+            }
+            if (editor) {
+                editor.innerHTML = '';
+                (profile.gear || []).forEach((g, idx) => {
+                    const row = document.createElement('div');
+                    row.className = 'grid gap-3 rounded-2xl border border-cream/10 bg-obsidian p-4 sm:grid-cols-4';
+                    row.innerHTML = `
+                        <input type="text" value="${g.role || ''}" placeholder="Role" data-g="role" class="rounded-xl border border-cream/15 bg-charcoal px-3 py-2 text-xs text-cream">
+                        <input type="text" value="${g.name || ''}" placeholder="Name" data-g="name" class="rounded-xl border border-cream/15 bg-charcoal px-3 py-2 text-xs text-cream">
+                        <input type="text" value="${g.spec || ''}" placeholder="Spec" data-g="spec" class="rounded-xl border border-cream/15 bg-charcoal px-3 py-2 text-xs text-cream">
+                        <button type="button" class="rounded-xl border border-red-500/40 px-3 py-2 font-mono text-[10px] uppercase text-red-400 hover:bg-red-500 hover:text-cream transition">Remove</button>
+                        <textarea rows="2" placeholder="Notes" data-g="notes" class="rounded-xl border border-cream/15 bg-charcoal px-3 py-2 text-xs text-cream sm:col-span-4">${g.notes || ''}</textarea>
+                    `;
+                    row.querySelectorAll('[data-g]').forEach(inp => {
+                        inp.addEventListener('change', e => { profile.gear[idx][e.target.dataset.g] = e.target.value; });
+                    });
+                    row.querySelector('button').addEventListener('click', () => {
+                        profile.gear.splice(idx, 1);
+                        renderGear();
+                    });
+                    editor.appendChild(row);
+                });
+            }
+        }
+
+        function switchStudioTab(key) {
+            document.querySelectorAll('.studio-tab-panel').forEach(p => p.classList.add('hidden'));
+            document.querySelectorAll('.studio-tab-btn').forEach(b => {
+                b.classList.remove('bg-cream', 'text-obsidian');
+                b.classList.add('text-cream/70');
+            });
+            document.getElementById(`tab-${key}-panel`)?.classList.remove('hidden');
+            const activeBtn = document.getElementById(`tab-${key}-btn`);
+            if (activeBtn) {
+                activeBtn.classList.add('bg-cream', 'text-obsidian');
+                activeBtn.classList.remove('text-cream/70');
+            }
+            if (key === 'manage') renderManageArchive();
+            if (key === 'gear') renderGear();
+        }
+
+        function setAdjustPreviewRatio(ratio) {
+            const frame = document.getElementById('adjust-preview-frame');
+            if (!frame) return;
+            const classes = {
+                hero: 'aspect-video',
+                about: 'aspect-[4/5] max-w-sm',
+                work: 'aspect-[21/10]',
+                footer: 'aspect-[21/7]'
+            };
+            frame.className = `relative mx-auto ${classes[ratio] || 'aspect-video'} w-full cursor-grab overflow-hidden rounded-xl border border-cream/15 bg-charcoal active:cursor-grabbing select-none touch-none`;
+            document.querySelectorAll('.adjust-ratio-btn').forEach(btn => {
+                const active = btn.dataset.ratio === ratio;
+                btn.classList.toggle('bg-cream', active);
+                btn.classList.toggle('text-obsidian', active);
+            });
+        }
+
+        function writeAdjustInputs() {
+            ['brightness', 'contrast', 'saturation', 'sepia', 'zoom', 'rotate'].forEach(k => {
+                const inp = document.getElementById(`adj-${k}`);
+                const val = document.getElementById(`val-${k}`);
+                if (inp) inp.value = tempAdjust[k];
+                if (val) val.textContent = k === 'rotate' ? `${tempAdjust[k]}°` : `${tempAdjust[k]}%`;
+            });
+            setText('val-pos', `X: ${Math.round(tempAdjust.posX)}% · Y: ${Math.round(tempAdjust.posY)}%`);
+            applyPhotoAdjustments(document.getElementById('adjust-preview-img'), tempAdjust);
+        }
+
+        function openAdjustModal(target) {
+            adjustTarget = target;
+            const imgEl = document.getElementById('adjust-preview-img');
+            let src = '';
+            let label = 'Editing Photo';
+            let ratio = 'work';
+            if (target.type === 'photo') {
+                const p = photos[target.index];
+                if (!p) return;
+                src = p.src;
+                label = `Editing: ${p.title}`;
+                tempAdjust = { ...defaultAdjust, ...(p.adjust || {}) };
+                ratio = 'work';
+            } else {
+                const map = { hero: ['heroImg', 'heroAdjust', 'Hero Image'], about: ['aboutImg', 'aboutAdjust', 'About Me Image'], footer: ['footerImg', 'footerAdjust', 'Footer Banner Image'] };
+                const [imgKey, adjKey, name] = map[target.key];
+                src = profile[imgKey];
+                label = `Editing: ${name}`;
+                tempAdjust = { ...defaultAdjust, ...(profile[adjKey] || {}) };
+                ratio = target.key;
+            }
+            setText('adjust-modal-label', label);
+            if (imgEl) imgEl.src = src;
+            setAdjustPreviewRatio(ratio);
+            writeAdjustInputs();
+            const m = document.getElementById('adjust-modal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+
+        function closeAdjustModal() {
+            const m = document.getElementById('adjust-modal');
+            if (m) { m.classList.add('hidden'); m.classList.remove('flex'); }
+            adjustTarget = null;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.lucide) lucide.createIcons();
+            updateClock();
+            setInterval(updateClock, 30000);
+            renderCategories();
+            renderProfile();
+            renderGear();
+            renderGallery();
+
+            function bindFeaturedUpload(btnId, inputId, profileKey) {
+                const btn = document.getElementById(btnId);
+                const input = document.getElementById(inputId);
+                btn?.addEventListener('click', () => input?.click());
+                input?.addEventListener('change', async e => {
+                    const file = e.target.files?.[0];
+                    if (!file) return;
+                    const dataUrl = await compressImageFile(file);
+                    profile[profileKey] = dataUrl;
+                    safeSetItem(STORAGE_KEY_PROFILE, JSON.stringify(profile));
+                    renderProfile();
+                    showToast('Featured image updated');
+                });
+            }
+
+            // Local file import
+            let pendingUploads = [];
+            const openConfirmUpload = (items) => {
+                if (!items.length) return;
+                pendingUploads = items;
+                const first = items[0];
+                const preview = document.getElementById('confirm-upload-preview');
+                const details = document.getElementById('confirm-upload-details');
+                if (preview) preview.src = first.src;
+                if (details) {
+                    details.innerHTML = `
+                        <p><span class="text-cream/45">Count:</span> ${items.length} photo(s)</p>
+                        <p><span class="text-cream/45">Title:</span> ${first.title}</p>
+                        <p><span class="text-cream/45">Category:</span> ${first.category}</p>
+                        <p><span class="text-cream/45">Location &amp; Year:</span> ${first.meta}</p>
+                        ${first.description ? `<p><span class="text-cream/45">Description:</span> ${first.description}</p>` : ''}
+                    `;
+                }
+                const m = document.getElementById('confirm-upload-modal');
+                m?.classList.remove('hidden');
+                m?.classList.add('flex');
+            };
+            const closeConfirmUpload = () => {
+                pendingUploads = [];
+                const m = document.getElementById('confirm-upload-modal');
+                m?.classList.add('hidden');
+                m?.classList.remove('flex');
+            };
+            document.getElementById('cancel-upload-btn')?.addEventListener('click', closeConfirmUpload);
+            document.getElementById('cancel-upload-x-btn')?.addEventListener('click', closeConfirmUpload);
+            document.getElementById('confirm-upload-btn')?.addEventListener('click', () => {
+                if (!pendingUploads.length) return;
+                const count = pendingUploads.length;
+                pendingUploads.forEach(item => photos.unshift(item));
+                safeSetItem(STORAGE_KEY_PHOTOS, JSON.stringify(photos));
+                document.getElementById('direct-url-input').value = '';
+                document.getElementById('direct-title-input').value = '';
+                document.getElementById('direct-desc-input').value = '';
+                closeConfirmUpload();
+                renderGallery();
+                renderManageArchive();
+                showToast(`Added ${count} photo(s) to Archive`);
+            });
+
+            document.getElementById('local-file-input')?.addEventListener('change', async e => {
+                const files = Array.from(e.target.files || []);
+                if (!files.length) return;
+                const cat = document.getElementById('import-category')?.value || categories[0];
+                const customTitle = document.getElementById('direct-title-input')?.value.trim();
+                const meta = document.getElementById('direct-meta-input')?.value.trim() || 'Kuala Lumpur • 2026';
+                const description = document.getElementById('direct-desc-input')?.value.trim() || '';
+                const prepared = [];
+                for (const file of files) {
+                    const src = await compressImageFile(file);
+                    const fallbackTitle = file.name.replace(/\.[^.]+$/, '').replace(/[-_]+/g, ' ');
+                    const title = (files.length === 1 && customTitle) ? customTitle : fallbackTitle;
+                    prepared.push({ id: `p_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`, title, category: cat, meta, description, src });
+                }
+                e.target.value = '';
+                openConfirmUpload(prepared);
+            });
+
+            // Direct URL import
+            document.getElementById('add-direct-url-btn')?.addEventListener('click', () => {
+                const src = document.getElementById('direct-url-input')?.value.trim();
+                const title = document.getElementById('direct-title-input')?.value.trim() || 'Untitled Work';
+                const meta = document.getElementById('direct-meta-input')?.value.trim() || 'Kuala Lumpur • 2026';
+                const category = document.getElementById('import-category')?.value || categories[0];
+                const description = document.getElementById('direct-desc-input')?.value.trim() || '';
+                if (!src) return;
+                openConfirmUpload([{ id: `p_${Date.now()}`, title, category, meta, description, src }]);
+            });
+
+            // Featured uploads & adjust buttons
+            bindFeaturedUpload('upload-hero-btn', 'upload-hero-input', 'heroImg');
+            bindFeaturedUpload('upload-about-btn', 'upload-about-input', 'aboutImg');
+            bindFeaturedUpload('upload-footer-btn', 'upload-footer-input', 'footerImg');
+            document.querySelectorAll('[data-adjust-featured]').forEach(btn => {
+                btn.addEventListener('click', () => openAdjustModal({ type: 'featured', key: btn.dataset.adjustFeatured }));
+            });
+
+            // Save profile changes
+            document.querySelectorAll('.save-profile-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const getVal = id => document.getElementById(id)?.value;
+                    if (getVal('edit-name') !== undefined) profile.name = getVal('edit-name');
+                    if (getVal('edit-email') !== undefined) profile.email = getVal('edit-email');
+                    if (getVal('edit-location') !== undefined) profile.location = getVal('edit-location');
+                    if (getVal('edit-about-role') !== undefined) profile.aboutRole = getVal('edit-about-role');
+                    if (getVal('edit-about-location') !== undefined) profile.aboutLocation = getVal('edit-about-location');
+                    if (getVal('edit-headline') !== undefined) profile.headline = getVal('edit-headline');
+                    if (getVal('edit-bio-1') !== undefined) profile.bio1 = getVal('edit-bio-1');
+                    if (getVal('edit-bio-2') !== undefined) profile.bio2 = getVal('edit-bio-2');
+                    if (getVal('edit-hero-url') !== undefined) profile.heroImg = getVal('edit-hero-url');
+                    if (getVal('edit-hero-exif') !== undefined) profile.heroExif = getVal('edit-hero-exif');
+                    if (getVal('edit-about-url') !== undefined) profile.aboutImg = getVal('edit-about-url');
+                    if (getVal('edit-footer-url') !== undefined) profile.footerImg = getVal('edit-footer-url');
+                    localStorage.setItem(STORAGE_KEY_PROFILE, JSON.stringify(profile));
+                    renderProfile();
+                    renderGear();
+                    showToast('Changes saved!');
+                });
+            });
+
+            document.getElementById('reset-profile-btn')?.addEventListener('click', () => {
+                profile = structuredClone(defaultProfile);
+                localStorage.setItem(STORAGE_KEY_PROFILE, JSON.stringify(profile));
+                renderProfile();
+                renderGear();
+                showToast('Defaults restored');
+            });
+
+            document.getElementById('add-gear-btn')?.addEventListener('click', () => {
+                profile.gear.push({ role: 'Accessory', name: 'New Item', spec: 'Spec', notes: 'Notes...' });
+                renderGear();
+            });
+
+            // Adjust Modal controls
+            document.getElementById('close-adjust-btn')?.addEventListener('click', closeAdjustModal);
+            document.getElementById('toggle-grid-btn')?.addEventListener('click', e => {
+                document.getElementById('adjust-grid-overlay')?.classList.toggle('hidden');
+                e.currentTarget.classList.toggle('bg-cream');
+                e.currentTarget.classList.toggle('text-obsidian');
+            });
+            document.querySelectorAll('.adjust-ratio-btn').forEach(btn => {
+                btn.addEventListener('click', () => setAdjustPreviewRatio(btn.dataset.ratio));
+            });
+            document.querySelectorAll('.preset-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    Object.assign(tempAdjust, adjustPresets[btn.dataset.preset]);
+                    writeAdjustInputs();
+                });
+            });
+            ['brightness', 'contrast', 'saturation', 'sepia', 'zoom', 'rotate'].forEach(k => {
+                document.getElementById(`adj-${k}`)?.addEventListener('input', e => {
+                    tempAdjust[k] = Number(e.target.value);
+                    writeAdjustInputs();
+                });
+            });
+            document.getElementById('reset-adjust-btn')?.addEventListener('click', () => {
+                tempAdjust = { ...defaultAdjust };
+                writeAdjustInputs();
+            });
+            document.getElementById('save-adjust-btn')?.addEventListener('click', () => {
+                if (!adjustTarget) return;
+                if (adjustTarget.type === 'photo') {
+                    photos[adjustTarget.index].adjust = { ...tempAdjust };
+                    localStorage.setItem(STORAGE_KEY_PHOTOS, JSON.stringify(photos));
+                    renderGallery();
+                } else {
+                    profile[`${adjustTarget.key}Adjust`] = { ...tempAdjust };
+                    localStorage.setItem(STORAGE_KEY_PROFILE, JSON.stringify(profile));
+                    renderProfile();
+                }
+                closeAdjustModal();
+                showToast('Adjustments saved!');
+            });
+
+            // Smooth drag-to-reposition using object-position
+            const frame = document.getElementById('adjust-preview-frame');
+            let dragging = false, startX = 0, startY = 0, startPosX = 50, startPosY = 50;
+            const onStart = (x, y) => {
+                dragging = true;
+                startX = x; startY = y;
+                startPosX = tempAdjust.posX; startPosY = tempAdjust.posY;
+            };
+            const onMove = (x, y) => {
+                if (!dragging || !frame) return;
+                const rect = frame.getBoundingClientRect();
+                const dx = ((x - startX) / rect.width) * 100;
+                const dy = ((y - startY) / rect.height) * 100;
+                tempAdjust.posX = Math.max(0, Math.min(100, startPosX - dx));
+                tempAdjust.posY = Math.max(0, Math.min(100, startPosY - dy));
+                writeAdjustInputs();
+            };
+            const onEnd = () => { dragging = false; };
+
+            frame?.addEventListener('mousedown', e => onStart(e.clientX, e.clientY));
+            window.addEventListener('mousemove', e => onMove(e.clientX, e.clientY));
+            window.addEventListener('mouseup', onEnd);
+            frame?.addEventListener('touchstart', e => onStart(e.touches[0].clientX, e.touches[0].clientY), { passive: true });
+            window.addEventListener('touchmove', e => onMove(e.touches[0].clientX, e.touches[0].clientY), { passive: true });
+            window.addEventListener('touchend', onEnd);
+
+            // Inquiry form
+            document.getElementById('contact-form')?.addEventListener('submit', e => {
+                e.preventDefault();
+                e.target.reset();
+                showToast('Inquiry sent — thanks for reaching out!');
+            });
+
+            // Mobile menu & navbar scroll
+            document.getElementById('mobile-menu-btn')?.addEventListener('click', () => {
+                document.getElementById('mobile-menu')?.classList.toggle('hidden');
+            });
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => document.getElementById('mobile-menu')?.classList.add('hidden'));
+            });
+            window.addEventListener('scroll', () => {
+                const nav = document.getElementById('navbar');
+                if (!nav) return;
+                if (window.scrollY > 40) {
+                    nav.classList.add('bg-obsidian/85', 'backdrop-blur-md', 'border-b', 'border-cream/10');
+                } else {
+                    nav.classList.remove('bg-obsidian/85', 'backdrop-blur-md', 'border-b', 'border-cream/10');
+                }
+            });
+
+            // Slideshow arrows & keyboard support
+            document.getElementById('prev-slide-btn')?.addEventListener('click', () => stepSlideshow(-1));
+            document.getElementById('next-slide-btn')?.addEventListener('click', () => stepSlideshow(1));
+            document.addEventListener('keydown', e => {
+                const adjOpen = !document.getElementById('adjust-modal')?.classList.contains('hidden');
+                if (adjOpen) return;
+                if (e.key === 'ArrowLeft') stepSlideshow(-1);
+                if (e.key === 'ArrowRight') stepSlideshow(1);
+                if (e.key === 'Escape') {
+                    const lb = document.getElementById('lightbox-modal');
+                    lb?.classList.add('hidden');
+                    lb?.classList.remove('flex');
+                }
+            });
+
+            // Lightbox
+            document.getElementById('expand-spotlight-btn')?.addEventListener('click', () => {
+                const filtered = getFilteredPhotos();
+                const current = filtered[activeSpotlightIndex];
+                if (!current) return;
+                const lbImg = document.getElementById('lightbox-img');
+                if (lbImg) {
+                    lbImg.src = current.src;
+                    applyPhotoAdjustments(lbImg, current.adjust);
+                }
+                setText('lightbox-caption', `${current.title} — ${current.meta || ''}${current.description ? ' • ' + current.description : ''}`);
+                const lb = document.getElementById('lightbox-modal');
+                lb?.classList.remove('hidden');
+                lb?.classList.add('flex');
+            });
+            document.getElementById('close-lightbox-btn')?.addEventListener('click', () => {
+                const lb = document.getElementById('lightbox-modal');
+                lb?.classList.add('hidden');
+                lb?.classList.remove('flex');
+            });
+
+            // Owner Mode Modal & Studio Access
+            const ownerModal = document.getElementById('owner-modal');
+            const openOwnerModal = () => {
+                ownerModal?.classList.remove('hidden');
+                ownerModal?.classList.add('flex');
+            };
+            const closeOwnerModal = () => {
+                ownerModal?.classList.add('hidden');
+                ownerModal?.classList.remove('flex');
+            };
+            document.getElementById('open-owner-modal-btn')?.addEventListener('click', openOwnerModal);
+            document.getElementById('close-owner-modal-btn')?.addEventListener('click', closeOwnerModal);
+            document.getElementById('enter-owner-btn')?.addEventListener('click', () => {
+                closeOwnerModal();
+                document.getElementById('studio')?.classList.remove('hidden');
+                document.getElementById('nav-import-link')?.classList.remove('hidden');
+                document.getElementById('mobile-import-link')?.classList.remove('hidden');
+                document.getElementById('studio')?.scrollIntoView({ behavior: 'smooth' });
+                showToast('Owner Mode enabled');
+            });
+            document.getElementById('exit-owner-btn')?.addEventListener('click', () => {
+                document.getElementById('studio')?.classList.add('hidden');
+                document.getElementById('nav-import-link')?.classList.add('hidden');
+                document.getElementById('mobile-import-link')?.classList.add('hidden');
+                showToast('Exited Owner Mode');
+            });
+
+            // Studio Tabs
+            ['local', 'manage', 'featured', 'about', 'gear'].forEach(key => {
+                document.getElementById(`tab-${key}-btn`)?.addEventListener('click', () => switchStudioTab(key));
+            });
+
+            // Category Manager
+            document.getElementById('add-category-btn')?.addEventListener('click', () => {
+                const inp = document.getElementById('new-category-input');
+                const name = inp?.value.trim();
+                if (!name) return;
+                if (categories.includes(name)) {
+                    showToast('Category already exists');
+                    return;
+                }
+                categories.push(name);
+                safeSetItem(STORAGE_KEY_CATEGORIES, JSON.stringify(categories));
+                inp.value = '';
+                renderCategories();
+                renderManageArchive();
+                showToast(`Added "${name}"`);
+            });
+            document.getElementById('manage-filter-category')?.addEventListener('change', renderManageArchive);
+        });
+    </script>
+</body>
+</html>
