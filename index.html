@@ -496,7 +496,9 @@
                 <h3 class="font-display text-3xl uppercase text-cream">Owner Access</h3>
                 <button id="close-owner-modal-btn" type="button" class="text-cream/60 hover:text-cream"><i data-lucide="x" class="h-5 w-5"></i></button>
             </div>
-            <p class="mb-6 font-mono text-xs leading-relaxed text-cream/65">Enter Owner Mode to import photos, edit categories, adjust images, and update your About Me &amp; Gear sections.</p>
+            <p class="mb-5 font-mono text-xs leading-relaxed text-cream/65">Enter your owner email to unlock Owner Mode and manage your portfolio.</p>
+            <input id="owner-email-input" type="email" placeholder="you@example.com" class="mb-3 w-full rounded-xl border border-cream/15 bg-obsidian px-4 py-3 text-sm text-cream focus:border-cream focus:outline-none">
+            <p id="owner-auth-error" class="mb-3 hidden font-mono text-[11px] text-red-400">Access denied — email does not match owner account.</p>
             <button id="enter-owner-btn" type="button" class="w-full rounded-xl bg-cream py-3 font-mono text-xs uppercase tracking-widest text-obsidian hover:opacity-90 transition">Enter Studio</button>
         </div>
     </div>
@@ -1365,8 +1367,12 @@
             // Owner Mode Modal & Studio Access
             const ownerModal = document.getElementById('owner-modal');
             const openOwnerModal = () => {
+                document.getElementById('owner-auth-error')?.classList.add('hidden');
+                const inp = document.getElementById('owner-email-input');
+                if (inp) inp.value = '';
                 ownerModal?.classList.remove('hidden');
                 ownerModal?.classList.add('flex');
+                setTimeout(() => inp?.focus(), 50);
             };
             const closeOwnerModal = () => {
                 ownerModal?.classList.add('hidden');
@@ -1374,13 +1380,28 @@
             };
             document.getElementById('open-owner-modal-btn')?.addEventListener('click', openOwnerModal);
             document.getElementById('close-owner-modal-btn')?.addEventListener('click', closeOwnerModal);
-            document.getElementById('enter-owner-btn')?.addEventListener('click', () => {
+            const attemptOwnerLogin = () => {
+                const entered = (document.getElementById('owner-email-input')?.value || '').trim().toLowerCase();
+                const allowedEmail = (profile.email || 'hello@dzikry.raw').trim().toLowerCase();
+                const errEl = document.getElementById('owner-auth-error');
+                if (!entered || entered !== allowedEmail) {
+                    errEl?.classList.remove('hidden');
+                    return;
+                }
+                errEl?.classList.add('hidden');
                 closeOwnerModal();
                 document.getElementById('studio')?.classList.remove('hidden');
                 document.getElementById('nav-import-link')?.classList.remove('hidden');
                 document.getElementById('mobile-import-link')?.classList.remove('hidden');
                 document.getElementById('studio')?.scrollIntoView({ behavior: 'smooth' });
                 showToast('Owner Mode enabled');
+            };
+            document.getElementById('enter-owner-btn')?.addEventListener('click', attemptOwnerLogin);
+            document.getElementById('owner-email-input')?.addEventListener('keydown', e => {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    attemptOwnerLogin();
+                }
             });
             document.getElementById('exit-owner-btn')?.addEventListener('click', () => {
                 document.getElementById('studio')?.classList.add('hidden');
