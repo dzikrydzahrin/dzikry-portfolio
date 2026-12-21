@@ -735,7 +735,9 @@
         let photos = loadFromStorage(STORAGE_KEY_PHOTOS, defaultPhotos);
         let profile = loadFromStorage(STORAGE_KEY_PROFILE, defaultProfile);
         let categories = loadFromStorage(STORAGE_KEY_CATEGORIES, defaultCategories);
-        let cloudinaryConfig = loadFromStorage(STORAGE_KEY_CLOUDINARY, { cloudName: '', uploadPreset: '' });
+        let cloudinaryConfig = loadFromStorage(STORAGE_KEY_CLOUDINARY, { cloudName: 'siusnuqs', uploadPreset: 'dzikry_unsigned' });
+        if (!cloudinaryConfig.cloudName) cloudinaryConfig.cloudName = 'siusnuqs';
+        if (!cloudinaryConfig.uploadPreset || cloudinaryConfig.uploadPreset === 'YOUR_UNSIGNED_PRESET') cloudinaryConfig.uploadPreset = 'dzikry_unsigned';
         let activeCategory = 'All';
         let slideIndex = 0;
         let adjustTarget = null; // { type: 'photo'|'hero'|'about'|'footer', id? }
